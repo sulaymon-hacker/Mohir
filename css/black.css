@@ -1,0 +1,17 @@
+.blach-h2 {
+  font-family: Poppins;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 125%;
+  letter-spacing: 0%;
+  color: white;
+}
+.black {
+  background-color: black;
+}
+
+.btn {
+  background: transparent;
+  border: none;
+}

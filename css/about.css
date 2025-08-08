@@ -1,0 +1,68 @@
+.about-h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  padding-top: 164px;
+  padding-bottom: 54px;
+}
+.about-h2 {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  max-width: 255px;
+  padding-top: 15px;
+}
+
+.about-p {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: grey;
+  padding-top: 10px;
+}
+.grop {
+  padding-top: 13px;
+}
+.about-parent {
+  display: flex;
+  align-items: center;
+  gap: 47px;
+  justify-content: center;
+}
+.about-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 47px;
+  background-color: #f6f6f6;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  padding-top: 30px;
+  border-radius: 23px;
+}
+.About {
+  padding-bottom: 242px;
+}
+@media (max-width: 820px) {
+  .about-parent {
+    flex-wrap: wrap;
+    padding-left: 30px;
+  }
+  .about-child {
+    flex-wrap: wrap;
+  }
+}

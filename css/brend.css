@@ -1,0 +1,63 @@
+.watchess {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 39px;
+}
+.container-gh p {
+  color: #8b8e99;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.brand-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  background-color: #f6f6f6;
+  border-radius: 22px;
+  padding-bottom: 43px;
+  padding-top: 46px;
+  padding-left: 39px;
+  padding-right: 21px;
+}
+.brand-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  background-color: #f6f6f6;
+  border-radius: 22px;
+  padding-bottom: 43px;
+  padding-top: 46px;
+  padding-left: 44px;
+  padding-right: 29px;
+}
+.watch-new {
+  padding-top: 119px;
+  padding-bottom: 155px;
+}
+.container-gh h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding-bottom: 9px;
+  max-width: 176px;
+}
+
+@media (max-width: 1000px) {
+  .watchess {
+    flex-wrap: wrap;
+    align-items: center;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+}

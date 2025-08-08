@@ -1,0 +1,33 @@
+.input-h1 {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  padding-bottom: 12px;
+}
+.input-p {
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: grey;
+  padding-bottom: 12px;
+}
+.input-child {
+  display: flex;
+  align-items: center;
+
+  gap: 187px;
+}
+@media (max-width: 860px) {
+  .input-child {
+    flex-wrap: wrap;
+    padding-left: 30px;
+  }
+}
